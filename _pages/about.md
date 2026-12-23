@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-My Chinese name is 罗中泽. I am currently a CIE M.phil. in the [T-Lab](https://xiaoyingtang-cuhk.github.io/en) of [<img src="../images/cuhksz.jpg" alt="CUHKSZ Logo" style="width: 20px; height: auto; vertical-align: middle; margin-right: 5px;">The Chinese University of Hong Kong, Shenzhen](https://sse.cuhk.edu.cn/en). Before this, I obtained a Bachelor of Engineering degree in Communication Engineering from [<img src="../images/NEFU_FLAG.png" alt="NEFU Logo" style="width: 20px; height: auto; vertical-align: middle; margin-right: 5px;">Northeast Forestry University](https://www.nefu.edu.cn/).
+My Chinese name is 罗中泽. I am currently a CIE Ph.D. stuent in the [T-Lab](https://xiaoyingtang-cuhk.github.io/en) of [<img src="../images/cuhksz.jpg" alt="CUHKSZ Logo" style="width: 20px; height: auto; vertical-align: middle; margin-right: 5px;">The Chinese University of Hong Kong, Shenzhen](https://sse.cuhk.edu.cn/en). Before this, I obtained a Bachelor of Engineering degree in Communication Engineering from [<img src="../images/NEFU_FLAG.png" alt="NEFU Logo" style="width: 20px; height: auto; vertical-align: middle; margin-right: 5px;">Northeast Forestry University](https://www.nefu.edu.cn/).
 
 My research interests include Multimodal Understanding, LLM Reasoning and Evaluation, Knowledge Graph. I am still in the initial learning stage of my scientific research and have strong self-motivation.
 
