@@ -89,7 +89,7 @@ Jingyun Sun, Chengxiao Dai, **Zhongze Luo**, Yangbo Chang, Yang Li*
 arXiv preprint arXiv:2407.16252, 2024.
 
 # 📖 Educations
-- *2025.09 - Now*, Master of Philosophy, Computer and Information Engineering, [T-Lab](https://xiaoyingtang-cuhk.github.io/en) of The Chinese University of Hong Kong, Shenzhen, China. Supervised by [Prof. Xiaoying Tang](https://sse.cuhk.edu.cn/en/faculty/tangxiaoying).
+- *2025.09 - Now*, Doctor of Philosophy, Computer and Information Engineering, [T-Lab](https://xiaoyingtang-cuhk.github.io/en) of The Chinese University of Hong Kong, Shenzhen, China. Supervised by [Prof. Xiaoying Tang](https://sse.cuhk.edu.cn/en/faculty/tangxiaoying).
 - *2021.09 - 2025.06*, Bachelor of Communication Engineering, Northeast Forestry University, Harbin, China. Supervised by [Prof. Guanghui Dong](https://ccie.nefu.edu.cn/info/1231/4791.htm), [Prof. Jingyun Sun](https://nefujing.github.io), and [Prof. Yang Li](https://sites.google.com/site/liyang0525/home). You are welcome to click [here](https://luozhongze.github.io/UG-thesis/) to view my undergraduate thesis, supervised by [Prof. Jian Wang](https://ccie.nefu.edu.cn/info/1231/4911.htm).
 
 # 🔍 Internships
