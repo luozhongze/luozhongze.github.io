@@ -27,6 +27,7 @@ You are welcome to click [here](https://luozhongze.github.io/aboutlzz/) to visit
 
 # 🔥 News
 - *now*: &nbsp;🎓🎓 I have **2** papers that have been submitted and are **Under Review**.
+- *2026.12*: &nbsp;🎉🎉 Honored to receive the BYD Scholarship of The Chinese University of Hong Kong, Shenzhen.
 - *2026.08*: &nbsp;🎉🎉 One Conference Paper Accepted by EMNLP 2026 Main. 
 - *2026.01*: &nbsp;🎉🎉 Two Conference Papers Accepted by ICASSP 2026 (One Oral).
 - *2025.06*: &nbsp;🎉🎉 One Journal Paper Accepted by Journal of Real-Time Image Processing 2025.
