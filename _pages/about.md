@@ -97,6 +97,7 @@ arXiv preprint arXiv:2407.16252, 2024.
 - *2024.01 - 2024.03*, [BYD](https://www.byd.com/), Shenzhen, China.
 
 # ✨ Honors and Awards
+- *2026.12* [BYD Scholarship of The Chinese University of Hong Kong, Shenzhen](https://foundation.cuhk.edu.cn/article/1576) (14 students from the entire school each year, CNY ¥20,000)
 - *2025.06* Outstanding Undergraduate Graduation Thesis of Northeast Forestry University (2/73, 3%)
 - *2024.08* Chinese Collegiate Computing Competition - Third Prize
 - *2022.11* Contemporary Undergraduate Mathematical Contest in Modeling - Provincial First Prize
